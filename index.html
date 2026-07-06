@@ -1,0 +1,977 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>合勝旅行社 · 2027 極地系列</title>
+<meta name="description" content="合勝旅遊 2027 極地郵輪系列，涵蓋北極、大西北航道、南極共 6 條精選航線，與 HX、QUARK、銀海郵輪 等頂級探險遊輪品牌合作，帶您深入地球極境。">
+<meta property="og:description" content="合勝旅遊 2027 極地郵輪系列，涵蓋北極、大西北航道、南極共 6 條精選航線，與 HX、QUARK、銀海郵輪 等頂級探險遊輪品牌合作，帶您深入地球極境。">
+<meta property="og:image" content="https://www.funvoyage.com.tw/material-alias/一頁式預告/巴芬灣.webp">
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+:root {
+  --bg:    #0b0b0b;
+  --bg2:   #111111;
+  --bg3:   #1a1a1a;
+  --white: #f5f0e8;
+  --gold:  #c8a84b;
+  --muted: rgba(245,240,232,0.42);
+}
+
+body {
+  font-family: 'Roboto', 'Noto Sans TC', sans-serif;
+  line-height: 1.7;
+}
+
+.polar-wrap {
+  background: #0b0b0b !important;
+  color: #f5f0e8 !important;
+  font-family: 'Roboto', 'Noto Sans TC', sans-serif;
+}
+
+/* ──────────── HERO ──────────── */
+.hero {
+  position: relative;
+  height: 100vh;
+  min-height: 600px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 72px;
+  overflow: hidden;
+}
+
+.hero-bg {
+  position: absolute;
+  inset: 0;
+  background-image: url("https://www.funvoyage.com.tw/material-alias/一頁式預告/巴芬灣.webp");
+  background-size: cover;
+  background-position: center 40%;
+  filter: brightness(0.42);
+  transition: transform 8s ease;
+}
+
+.hero:hover .hero-bg { transform: scale(1.03); }
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(11,11,11,0.95) 0%, rgba(11,11,11,0.2) 55%, transparent 100%);
+}
+
+.hero-content { position: relative; z-index: 1; max-width: 860px; }
+
+.hero-tag {
+  font-size: 11px;
+  letter-spacing: 6px;
+  color: #c8a84b;
+  margin-bottom: 20px;
+  font-weight: 400;
+}
+
+.hero-title {
+  font-size: clamp(2.6rem, 5.5vw, 5rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+  color: #f5f0e8 !important;
+  margin-bottom: 28px;
+  white-space: nowrap;
+}
+
+.hero-title em { font-style: normal; color: #c8a84b; }
+
+.hero-sub {
+  font-size: 13px;
+  letter-spacing: 4px;
+  color: rgba(245,240,232,0.42);
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.hero-sub::before,
+.hero-sub::after {
+  content: '';
+  width: 44px;
+  height: 1px;
+  background: #c8a84b;
+  opacity: 0.55;
+  flex-shrink: 0;
+}
+
+.hero-num {
+  position: absolute;
+  top: 60px;
+  right: 72px;
+  z-index: 1;
+}
+
+.hero-num-big {
+  font-size: clamp(5rem, 14vw, 11rem);
+  font-weight: 700;
+  color: #f5f0e8 !important;
+  opacity: 0.04;
+  letter-spacing: -4px;
+  line-height: 1;
+}
+
+.hero-scroll {
+  position: absolute;
+  bottom: 36px;
+  right: 72px;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 9px;
+  letter-spacing: 4px;
+  color: rgba(245,240,232,0.42);
+  writing-mode: vertical-rl;
+}
+
+.hero-scroll::after {
+  content: '';
+  width: 1px;
+  height: 44px;
+  background: linear-gradient(to bottom, #c8a84b, transparent);
+  opacity: 0.4;
+  animation: scrollLine 2s ease-in-out infinite;
+}
+
+@keyframes scrollLine {
+  0%,100% { opacity: 0.2; }
+  50%      { opacity: 0.5; }
+}
+
+/* ──────────── EDITORIAL INTRO ──────────── */
+.editorial-intro {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  padding: 100px 72px;
+  border-bottom: 1px solid rgba(200,168,75,0.12);
+}
+
+.editorial-intro-left {
+  padding-right: 60px;
+  border-right: 1px solid rgba(200,168,75,0.15);
+}
+
+.editorial-intro-eyebrow {
+  font-size: 10px;
+  letter-spacing: 5px;
+  color: #c8a84b;
+  margin-bottom: 24px;
+  font-weight: 400;
+}
+
+.editorial-intro-index {
+  font-size: clamp(3.5rem, 8vw, 6rem);
+  font-weight: 700;
+  line-height: 1;
+  color: #f5f0e8 !important;
+  opacity: 0.06;
+  letter-spacing: -2px;
+}
+
+.editorial-intro-right {
+  padding-left: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.editorial-intro-right p {
+  font-size: 15px;
+  color: rgba(245,240,232,0.7);
+  line-height: 2.1;
+  letter-spacing: 0.04em;
+  margin-bottom: 32px;
+}
+
+.editorial-intro-right p:last-child { margin-bottom: 0; }
+.editorial-intro-right p strong { color: #f5f0e8 !important; font-weight: 600; }
+
+/* ──────────── REGION HEADER ──────────── */
+.region-section { margin-bottom: 0; }
+
+.region-hdr { padding: 96px 72px 56px; }
+
+.region-num {
+  font-size: 10px;
+  letter-spacing: 5px;
+  color: #c8a84b;
+  font-weight: 400;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.region-name {
+  font-size: clamp(4rem, 10vw, 8rem);
+  font-weight: 700;
+  color: #f5f0e8 !important;
+  letter-spacing: 0.08em;
+  line-height: 0.95;
+  margin-bottom: 32px;
+}
+
+.region-name-en {
+  font-size: 11px;
+  letter-spacing: 6px;
+  color: rgba(245,240,232,0.42);
+  text-transform: uppercase;
+  display: block;
+}
+
+.region-desc {
+  font-size: 13px;
+  letter-spacing: 1.5px;
+  color: rgba(245,240,232,0.42);
+  max-width: 600px;
+  line-height: 2.2;
+  margin-top: 28px;
+  padding-top: 28px;
+  border-top: 1px solid rgba(200,168,75,0.15);
+}
+
+/* ──────────── CARD GRID ──────────── */
+.card-grid {
+  display: grid;
+  gap: 2px;
+  padding: 0 72px 80px;
+}
+
+.card-grid-2 { grid-template-columns: 1fr 1fr; }
+.card-grid-3 { grid-template-columns: 1fr 1fr 1fr; }
+
+/* ──────────── CARD (上圖下文) ──────────── */
+.card {
+  background: #111111 !important;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 60px rgba(0,0,0,0.6);
+  z-index: 1;
+  position: relative;
+}
+
+/* 圖片區 */
+.card-img {
+  position: relative;
+  overflow: hidden;
+  height: 320px;
+  flex-shrink: 0;
+}
+
+.card-grid-2 .card-img { height: 380px; }
+.card-grid-3 .card-img { height: 280px; }
+
+.card-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.65s ease;
+  opacity: 0.88;
+}
+
+.card:hover .card-img img { transform: scale(1.06); }
+
+.card-badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  z-index: 2;
+  font-size: 9px;
+  letter-spacing: 2px;
+  padding: 5px 14px;
+  font-weight: 600;
+}
+
+.card-num {
+  position: absolute;
+  top: 16px;
+  left: 18px;
+  z-index: 2;
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: rgba(245,240,232,0.5);
+}
+
+.badge-hot  { background: rgba(212,98,42,0.92); color: #fff; }
+.badge-soon { background: rgba(30,45,90,0.88);  color: rgba(255,255,255,0.8); }
+
+/* 文字區 */
+.card-info {
+  padding: 28px 32px;
+  border-top: 1px solid rgba(200,168,75,0.15);
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.card-tag {
+  font-size: 11px;
+  letter-spacing: 4px;
+  color: #c8a84b;
+  margin-bottom: 12px;
+}
+
+.card-title {
+  font-size: clamp(1rem, 1.6vw, 1.3rem);
+  font-weight: 600;
+  color: #f5f0e8 !important;
+  letter-spacing: 0.06em;
+  line-height: 1.6;
+  margin-bottom: 0;
+}
+
+/* Hover 展開列點 */
+.card-details {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.45s ease, margin 0.45s ease;
+  margin-top: 0;
+}
+
+.card:hover .card-details {
+  max-height: 260px;
+  margin-top: 18px;
+}
+
+.card-points {
+  padding-bottom: 4px;
+  border-top: 1px solid rgba(200,168,75,0.15);
+  padding-top: 16px;
+}
+
+.card-points p {
+  font-size: 14px;
+  color: rgba(245,240,232,0.65);
+  letter-spacing: 0.04em;
+  line-height: 1.95;
+}
+
+.card-points p::before { content: '· '; color: #c8a84b; }
+
+/* 底部：日期 + 按鈕 */
+.card-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 18px;
+  border-top: 1px solid rgba(200,168,75,0.18);
+  margin-top: auto;
+  padding-top: 16px;
+}
+
+.card:not(:hover) .card-footer { margin-top: auto; padding-top: 16px; }
+.card:hover .card-footer { margin-top: 14px; }
+
+.card-toggle {
+  display: none;
+  text-align: center;
+  font-size: 12px;
+  color: #c8a84b;
+  letter-spacing: 0.08em;
+  padding: 10px 0 2px;
+  opacity: 0.85;
+  user-select: none;
+}
+
+.card-date {
+  font-size: 13px;
+  color: rgba(245,240,232,0.5);
+  letter-spacing: 0.5px;
+}
+
+.card-btn {
+  display: inline-block;
+  font-size: 13px;
+  letter-spacing: 2.5px;
+  padding: 8px 20px;
+  background: #c8a84b;
+  color: #0b0b0b;
+  text-decoration: none;
+  font-weight: 600;
+  transition: background 0.2s;
+  white-space: nowrap;
+  border: none;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.card-btn:hover { background: #f5f0e8; }
+
+.card-btn.disabled {
+  background: transparent;
+  color: rgba(245,240,232,0.32);
+  border: 1px solid rgba(200,168,75,0.25);
+  cursor: default;
+  font-weight: 400;
+}
+
+.nwp-wrap { padding: 0 72px 80px; }
+
+/* ──────────── NW PASSAGE 橫式卡片 ──────────── */
+.card-horizontal {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  min-height: 440px;
+  background: #111111 !important;
+  overflow: hidden;
+  cursor: default;
+}
+
+.card-horizontal .card-img {
+  height: auto;
+  min-height: 440px;
+}
+
+.card-horizontal .card-img img {
+  transition: transform 0.65s ease;
+}
+
+.card-horizontal:hover .card-img img { transform: scale(1.04); }
+
+.card-horizontal .card-info {
+  border-top: none;
+  border-left: 1px solid rgba(200,168,75,0.15);
+  padding: 52px 48px;
+  justify-content: center;
+}
+
+.card-horizontal .card-title {
+  font-size: clamp(1.2rem, 2vw, 1.6rem);
+  margin-bottom: 0;
+}
+
+.card-horizontal .card-details {
+  max-height: none;
+  margin-top: 20px;
+  overflow: visible;
+}
+
+.card-horizontal .card-footer { margin-top: 32px; }
+
+/* ──────────── PULL QUOTE ──────────── */
+.pull-quote {
+  padding: 80px 72px;
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  border-top: 1px solid rgba(200,168,75,0.1);
+  border-bottom: 1px solid rgba(200,168,75,0.1);
+}
+
+.pull-quote-label {
+  font-size: 9px;
+  letter-spacing: 5px;
+  color: #c8a84b;
+  opacity: 0.6;
+  padding-top: 6px;
+}
+
+.pull-quote-text {
+  font-size: clamp(1.1rem, 2.2vw, 1.65rem);
+  font-weight: 300;
+  color: rgba(245,240,232,0.82);
+  line-height: 1.9;
+  letter-spacing: 0.06em;
+  border-left: 1px solid rgba(200,168,75,0.3);
+  padding-left: 48px;
+}
+
+.pull-quote-text em { font-style: normal; color: #c8a84b; }
+
+/* ──────────── CLOSING ──────────── */
+.closing {
+  padding: 140px 72px;
+  text-align: center;
+  background: #111111 !important;
+  position: relative;
+  overflow: hidden;
+}
+
+.closing-bg-num {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: clamp(120px, 25vw, 200px);
+  font-weight: 700;
+  color: #c8a84b;
+  opacity: 0.03;
+  white-space: nowrap;
+  letter-spacing: -6px;
+  pointer-events: none;
+  user-select: none;
+}
+
+.closing-inner { position: relative; z-index: 1; max-width: 740px; margin: 0 auto; }
+
+.closing-divider {
+  width: 48px;
+  height: 1px;
+  background: #c8a84b;
+  opacity: 0.45;
+  margin: 0 auto 40px;
+}
+
+.closing h2 {
+  font-size: clamp(1.3rem, 3vw, 2.2rem);
+  font-weight: 400;
+  color: #f5f0e8 !important;
+  letter-spacing: 0.12em;
+  line-height: 2;
+  margin-bottom: 24px;
+}
+
+.closing p {
+  font-size: 11px;
+  letter-spacing: 5px;
+  color: rgba(245,240,232,0.42);
+}
+
+/* ──────────── FOOTER ──────────── */
+footer {
+  background: #0b0b0b !important;
+  padding: 56px 24px;
+  text-align: center;
+  color: rgba(245,240,232,0.38);
+  font-size: 12px;
+  letter-spacing: 2px;
+  border-top: 1px solid rgba(255,255,255,0.05);
+}
+
+.footer-logo {
+  font-size: 1rem;
+  color: rgba(245,240,232,0.75);
+  letter-spacing: 5px;
+  margin-bottom: 14px;
+}
+
+.footer-divider {
+  width: 28px;
+  height: 1px;
+  background: #c8a84b;
+  opacity: 0.38;
+  margin: 0 auto 14px;
+}
+
+footer a { color: #c8a84b; text-decoration: none; }
+footer a:hover { color: #f5f0e8 !important; }
+
+.footer-btns {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+  margin-top: 24px;
+  flex-wrap: wrap;
+}
+.footer-btn {
+  display: inline-block;
+  padding: 12px 28px;
+  font-size: 14px;
+  letter-spacing: 2px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.2s, color 0.2s;
+  white-space: nowrap;
+}
+.footer-btn-line {
+  background: #06c755;
+  color: #fff !important;
+}
+.footer-btn-line:hover { background: #05a847 !important; color: #fff !important; }
+.footer-btn-lecture {
+  background: transparent;
+  color: #c8a84b !important;
+  border: 1px solid #c8a84b;
+}
+.footer-btn-lecture:hover { background: #c8a84b !important; color: #0b0b0b !important; }
+
+/* ──────────── MOBILE ──────────── */
+@media (max-width: 768px) {
+  .hero { padding: 0 24px; }
+  .hero-num, .hero-scroll { display: none; }
+  .hero-sub::before, .hero-sub::after { display: none; }
+  .hero-title { font-size: 2.4rem; white-space: nowrap; }
+
+  .editorial-intro { grid-template-columns: 1fr; padding: 64px 24px; }
+  .editorial-intro-left { border-right: none; border-bottom: 1px solid rgba(200,168,75,0.15); padding-right: 0; padding-bottom: 32px; }
+  .editorial-intro-right { padding-left: 0; padding-top: 32px; }
+
+  .region-hdr { padding: 64px 24px 40px; }
+  .region-name { font-size: 3.5rem; }
+
+  .card-grid { padding: 0 16px 60px; gap: 16px; }
+  .card-grid-2, .card-grid-3 { grid-template-columns: 1fr; }
+  .card-grid-2 .card-img, .card-grid-3 .card-img { height: 260px; }
+
+  .card-details { max-height: 0; margin-top: 0; }
+  .card:hover .card-details { max-height: 0; }
+
+  .nwp-wrap { padding: 0 16px 60px; }
+  .card-horizontal { grid-template-columns: 1fr; }
+  .card-horizontal .card-img { min-height: 260px; }
+  .card-horizontal .card-info { border-left: none; border-top: 1px solid rgba(200,168,75,0.15); padding: 28px 24px; }
+  .card-horizontal { overflow: visible; }
+  .card-horizontal .card-details { max-height: 0; margin-top: 0; overflow: hidden; }
+  .card-horizontal .card-footer { margin-top: 16px; }
+  .card-toggle { display: block; }
+
+  .pull-quote { grid-template-columns: 1fr; padding: 56px 24px; gap: 20px; }
+  .pull-quote-text { border-left: none; padding-left: 0; border-top: 1px solid rgba(200,168,75,0.3); padding-top: 24px; }
+
+  .closing { padding: 80px 24px; }
+}
+</style>
+</head>
+<body>
+<div class="polar-wrap">
+
+
+<!-- ══════════════════════════ HERO ══════════════════════════ -->
+<div class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-tag">合 勝 旅 遊 &nbsp;·&nbsp; 2 0 2 7 全 新 篇 章</div>
+    <h1 class="hero-title">極 地 郵 輪 <em>系 列</em></h1>
+    <div class="hero-sub">北 極 &nbsp;×&nbsp; 大 西 北 航 道 &nbsp;×&nbsp; 南 極 &nbsp;·&nbsp; 7 個精選行程</div>
+  </div>
+  <div class="hero-scroll">SCROLL</div>
+</div>
+
+
+<!-- ══════════════════════════ 編輯引言 ══════════════════════════ -->
+<div class="editorial-intro">
+  <div class="editorial-intro-left">
+    <div class="editorial-intro-eyebrow">POLAR SERIES 2027</div>
+  </div>
+  <div class="editorial-intro-right">
+    <p>不同於尋常的旅遊地點，極地探險是許多旅人的人生清單之一。<strong>北極的永晝、南極的純白</strong>，以及那條傳奇的西北航道——這裡沒有人群，只有冰川、野生動物，與無邊的靜謐。</p>
+    <p>2027 年，合勝旅遊精選 <strong>7 個極地行程</strong>，涵蓋史瓦巴德、格陵蘭、阿蒙森航線、福克蘭群島，帶你抵達地圖最邊緣的地方。</p>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════ 01 北極 ══════════════════════════ -->
+<section class="region-section">
+
+  <div class="region-hdr">
+    <span class="region-num">REGION 01</span>
+    <h2 class="region-name">北 極</h2>
+    <span class="region-name-en">ARCTIC</span>
+    <p class="region-desc">史瓦巴德 · 法羅群島 · 羅浮敦群島 · 聖壇岩 &nbsp;—&nbsp; 追尋北極熊，遇見永晝的壯麗秘境</p>
+  </div>
+
+  <div class="card-grid card-grid-3">
+
+    <!-- 北極 01 -->
+    <div class="card">
+      <div class="card-img">
+        <span class="card-num">01</span>
+        <img src="https://www.funvoyage.com.tw/material-alias/一頁式預告/Disko-Bay.JPG.webp" alt="北極圈格陵蘭巨冰之境">
+      </div>
+      <div class="card-info">
+        <div class="card-tag">HX 探 險 遊 輪 &nbsp;·&nbsp; 18 天</div>
+        <h3 class="card-title">北極圈格陵蘭 · 巨冰之境<br>冰島 · 格陵蘭極地探險</h3>
+        <div class="card-details">
+          <div class="card-points">
+            <p>深入世界最大的冰山舞台——迪斯科灣，穿梭於萬年冰河與巨型冰山之間</p>
+            <p>走訪世界遺產伊盧利薩特冰峽灣，見證冰山誕生的震撼奇景</p>
+            <p>航向烏曼納克峽灣與北極聚落，感受因紐特文化與遺世獨立的北境生活</p>
+            <p>有機會觀賞座頭鯨、海豹及豐富的北極野生動物，感受極地生態的迷人魅力</p>
+          </div>
+        </div>
+        <div class="card-footer">
+          <span class="card-date">2027 / 06 / 28 出發</span>
+          <span class="card-btn disabled">敬 請 期 待</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 北極 02 -->
+    <div class="card">
+      <div class="card-img">
+        <span class="card-num">02</span>
+        <img src="https://www.funvoyage.com.tw/material-alias/一頁式預告/HX奮進號.webp" alt="北極四島大發現">
+      </div>
+      <div class="card-info">
+        <div class="card-tag">HX 探 險 遊 輪 &nbsp;·&nbsp; 22 天</div>
+        <h3 class="card-title">極地邊緣的靜謐與壯麗<br>北極四島大發現</h3>
+        <div class="card-details">
+          <div class="card-points">
+            <p>搭乘 HX 前進號深入史瓦巴德，追蹤北極熊足跡</p>
+            <p>挑戰北緯 80 度冰蓋邊界，征服羅浮敦 · 聖壇岩</p>
+            <p>法羅群島天空之湖、草皮屋村落、海鸚生態巡禮</p>
+            <p>挪威聖壇岩健行 登上懸崖欣賞呂瑟峽灣壯麗</p>
+            <p>世界最美小鎮羅弗敦群島 紅色漁屋峽灣山景一次收藏</p>
+          </div>
+        </div>
+        <div class="card-footer">
+          <span class="card-date">2027 / 06 / 05 出發</span>
+          <a href="https://www.funvoyage.com.tw/products/group/detail?id=NOF22270605A&sacct_no=90257234" target="_blank" class="card-btn">查 看 詳 情</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 北極 03 -->
+    <div class="card">
+      <div class="card-img">
+        <span class="card-num">03</span>
+        <span class="card-badge badge-soon">敬 請 期 待</span>
+        <img src="https://www.funvoyage.com.tw/material-alias/一頁式預告/摩納哥冰川03.webp" alt="Quark北極四島北歐雙國">
+      </div>
+      <div class="card-info">
+        <div class="card-tag">Quark Expeditions &nbsp;·&nbsp; 22 天</div>
+        <h3 class="card-title">北極四島 &amp; 北歐雙國</h3>
+        <div class="card-details">
+          <div class="card-points">
+            <p>2027全新行程 北極探險</p>
+            <p>Quark 探險船隊，專業極地嚮導全程帶領</p>
+            <p>丹麥、芬蘭、挪威、北極圈一次搜集</p>
+            <p>詳細資訊即將公布，歡迎提前登記</p>
+          </div>
+        </div>
+        <div class="card-footer">
+          <span class="card-date">2027 / 06 / 26 出發</span>
+          <span class="card-btn disabled">敬 請 期 待</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════ PULL QUOTE 01 ══════════════════════════ -->
+<div class="pull-quote">
+  <div class="pull-quote-label">ARCTIC · NOTE</div>
+  <p class="pull-quote-text">
+    在北緯 80 度的冰蓋邊界，<em>時間像是靜止的</em>——<br>
+    沒有日落，只有無邊的光，與遠方冰山悄悄移動的聲音。
+  </p>
+</div>
+
+
+<!-- ══════════════════════════ 02 大西北航道 ══════════════════════════ -->
+<section class="region-section">
+
+  <div class="region-hdr">
+    <span class="region-num">REGION 02</span>
+    <h2 class="region-name">大西北航道</h2>
+    <span class="region-name-en">NORTHWEST PASSAGE</span>
+    <p class="region-desc">阿蒙森航線 · 巴芬灣 · 格陵蘭 &nbsp;—&nbsp; 沿著探險家的足跡，航越極地傳奇</p>
+  </div>
+
+  <div class="nwp-wrap">
+    <div class="card-horizontal">
+      <div class="card-img">
+        <span class="card-num">01</span>
+        <img src="https://www.funvoyage.com.tw/material-alias/一頁式預告/西北.webp" alt="大西北航道">
+      </div>
+      <div class="card-info">
+        <div class="card-tag">HX 探 險 遊 輪 &nbsp;·&nbsp; 29 天</div>
+        <h3 class="card-title">大西北航道<br>阿蒙森航線 · 巴芬灣 · 格陵蘭極地探險</h3>
+        <div class="card-details">
+          <div class="card-points">
+            <p>橫越大西北航道，深入加拿大西北極地區，沿阿蒙森航線展開極地探險</p>
+            <p>航經巴芬灣至格陵蘭，欣賞壯闊冰川景觀與海上浮冰</p>
+            <p>有機會觀察獨角鯨等極地生態</p>
+            <p>走訪因紐特人社區，體驗北極自然與人文交織的珍稀旅程</p>
+          </div>
+        </div>
+        <div class="card-footer">
+          <span class="card-date">2027 / 08 / 06 出發</span>
+          <a href="https://www.funvoyage.com.tw/products/group/mold/SEA29" target="_blank" class="card-btn">查 看 詳 情</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</section>
+
+
+<!-- ══════════════════════════ PULL QUOTE 02 ══════════════════════════ -->
+<div class="pull-quote">
+  <div class="pull-quote-label">ANTARCTIC · NOTE</div>
+  <p class="pull-quote-text">
+    南極不是一個目的地，<em>它是一種境界</em>——<br>
+    當你踏上那片白色大陸，才明白地球原來可以如此純粹。
+  </p>
+</div>
+
+
+<!-- ══════════════════════════ 03 南極 ══════════════════════════ -->
+<section class="region-section">
+
+  <div class="region-hdr">
+    <span class="region-num">REGION 03</span>
+    <h2 class="region-name">南 極</h2>
+    <span class="region-name-en">ANTARCTICA</span>
+    <p class="region-desc">福克蘭群島 · 南喬治亞島 · 雪丘島 · 德瑞克海峽 &nbsp;—&nbsp; 與企鵝相遇，踏上地球最純粹的大陸</p>
+  </div>
+
+  <div class="card-grid card-grid-3">
+
+    <!-- 南極 01 -->
+    <div class="card">
+      <div class="card-img">
+        <span class="card-num">01</span>
+        <img src="https://www.funvoyage.com.tw/material-alias/一頁式預告/阿蒙森南極.webp" alt="南極福克蘭群島">
+      </div>
+      <div class="card-info">
+        <div class="card-tag">HX 探 險 遊 輪 &nbsp;·&nbsp; 20 天</div>
+        <h3 class="card-title">南極 · 福克蘭群島<br>極地奇跡 20日 小資圓夢</h3>
+        <div class="card-details">
+          <div class="card-points">
+            <p>合勝最受歡迎南極入門款，CP 值最高極地首選</p>
+            <p>南極半島 · 福克蘭群島深度探索</p>
+            <p>HX南森號 混合動力郵輪 環保×靜音設計</p>
+            <p>近距離觀察南極生態 企鵝鯨魚海豹等你發現</p>
+            <p>一生一次體驗 雪地健行、冰川間划獨木舟</p>
+          </div>
+        </div>
+        <div class="card-footer">
+          <span class="card-date">2027 / 12 / 03 出發</span>
+          <a href="https://www.funvoyage.com.tw/products/group/mold/ANT20" target="_blank" class="card-btn">查 看 詳 情</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- 南極 02 -->
+    <div class="card">
+      <div class="card-img">
+        <span class="card-num">02</span>
+        <span class="card-badge badge-soon">敬 請 期 待</span>
+        <img src="https://www.funvoyage.com.tw/material-alias/一頁式預告/銀海.webp" alt="銀海飛越德瑞克海峽">
+      </div>
+      <div class="card-info">
+        <div class="card-tag">銀 海 郵 輪 &nbsp;·&nbsp; 15 天</div>
+        <h3 class="card-title">飛越德瑞克海峽<br>雙程包機 15日</h3>
+        <div class="card-details">
+          <div class="card-points">
+            <p>飛越德瑞克海峽，省去海浪顛簸，直抵南極</p>
+            <p>銀海奮進號頂級郵輪 全包奢華服務</p>
+            <p>雙程包機往返蓬塔阿雷納斯至南極</p>
+            <p>極地生態奇遇 企鵝 海豹近距離感動</p>
+            <p>衝鋒艇登陸、健行獨木舟 多元探險活動</p>
+          </div>
+        </div>
+        <div class="card-footer">
+          <span class="card-date">2027 / 11 / 26 出發</span>
+          <span class="card-btn disabled">敬 請 期 待</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 南極 03 -->
+    <div class="card">
+      <div class="card-img">
+        <span class="card-num">03</span>
+        <span class="card-badge badge-soon">敬 請 期 待</span>
+        <img src="https://www.funvoyage.com.tw/material-alias/一頁式預告/雪丘島.webp" alt="帝王企鵝雪丘島">
+      </div>
+      <div class="card-info">
+        <div class="card-tag">Quark Expeditions &nbsp;·&nbsp; 18 天</div>
+        <h3 class="card-title">南極雪丘島 王者之約<br>帝王企鵝極地邂逅</h3>
+        <div class="card-details">
+          <div class="card-points">
+            <p>乘坐Quark最先進極地探險船Ultramarine</p>
+            <p>雪丘島是全球少數可近距離接觸帝王企鵝的秘境</p>
+            <p>繁殖季族群壯觀，每年登島名額極度稀缺</p>
+            <p>搭乘直升機接送至棲息地</p>
+          </div>
+        </div>
+        <div class="card-footer">
+          <span class="card-date">2027 / 11 / 14 出發</span>
+          <span class="card-btn disabled">敬 請 期 待</span>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- 南極三大行程航線圖 -->
+  <div class="antarctica-route-map" style="max-width:1160px;margin:8px auto 72px;padding:0 20px;">
+    <iframe src="https://www.funvoyage.com.tw/material-alias/antarctica-map-standalone-v8.html" title="南極行程航線圖"
+      style="width:100%;height:clamp(420px,64vh,660px);border:0;border-radius:14px;
+             box-shadow:0 10px 40px rgba(0,0,0,.35);background:#0B2138;display:block;"></iframe>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════ CLOSING ══════════════════════════ -->
+<div class="closing">
+  <div class="closing-bg-num">2027</div>
+  <div class="closing-inner">
+    <div class="closing-divider"></div>
+    <h2>
+      從冰川、浮冰、到世界盡頭的航道<br>
+      一次收藏地球最純粹的風景與感動
+    </h2>
+    <div style="height: 16px;"></div>
+    <p>合 勝 旅 遊 &nbsp;·&nbsp; 極 地 系 列 &nbsp;·&nbsp; 2 0 2 7</p>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════ FOOTER ══════════════════════════ -->
+<footer>
+  <div class="footer-logo">合 勝 旅 行 社 &nbsp; Fun Voyage</div>
+  <div class="footer-divider"></div>
+  <p>☎ <a href="tel:0227119488">02-2711-9488</a> &nbsp;｜&nbsp; 104 台北市中山區復興北路 40 號 8 樓</p>
+  <div class="footer-btns">
+    <a href="https://lin.ee/XJyX6L1K" target="_blank" class="footer-btn footer-btn-line">加 Line 專 人 諮 詢</a>
+    <a href="https://www.funvoyage.com.tw/lecture/" target="_blank" class="footer-btn footer-btn-lecture">近 期 講 座</a>
+    <a href="https://www.funvoyage.com.tw/polar/" target="_blank" class="footer-btn footer-btn-lecture">更 多 極 地 行 程</a>
+  </div>
+</footer>
+
+</div><!-- /polar-wrap -->
+
+<script>
+document.querySelectorAll('.card, .card-horizontal').forEach(function(card) {
+  var toggle = document.createElement('div');
+  toggle.className = 'card-toggle';
+  toggle.textContent = '點擊查看行程特色 ▼';
+  var info = card.querySelector('.card-info');
+  if (info) info.insertBefore(toggle, info.querySelector('.card-details'));
+
+  card.addEventListener('click', function(e) {
+    if (e.target.tagName === 'A') return;
+    if (window.innerWidth > 768) return;
+    var details = card.querySelector('.card-details');
+    if (!details) return;
+    var isOpen = details.style.maxHeight && details.style.maxHeight !== '0px';
+    document.querySelectorAll('.card-details').forEach(function(d) {
+      d.style.maxHeight = '0';
+      d.style.marginTop = '0';
+    });
+    document.querySelectorAll('.card-toggle').forEach(function(t) {
+      t.textContent = '點擊查看行程特色 ▼';
+    });
+    if (!isOpen) {
+      details.style.maxHeight = '500px';
+      details.style.marginTop = '12px';
+      toggle.textContent = '收起 ▲';
+    }
+  });
+});
+</script>
+
+</body>
+</html>
